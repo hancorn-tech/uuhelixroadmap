@@ -1,0 +1,23 @@
+United Utilities: service management maturity scorecard
+=========================================================
+
+There are two ways to give your scores. Use whichever works for you.
+
+1. United_Utilities_Scorecard.html  (recommended)
+   - Save it to your laptop, then open it in Edge or Chrome (double-click it,
+     or right-click > Open with > Microsoft Edge).
+   - Follow the four steps at the top: your name, your sections, your scores,
+     then press "Email my answers" and press Send in your email app.
+   - If no email opens, press "Download file" and attach it to an email to
+     sean@helixops.ai, or press "Copy answers" and paste them into an email.
+   - It doesn't work in an email or Outlook preview, or on an iPhone.
+     Save it first, then open it.
+
+2. UU_Scorecard_Capture.xlsx  (if the file above won't open)
+   - Open it in Excel and go to the "Your scores" sheet.
+   - Add your name and team, then score each capability you know, 1 to 10,
+     for Maturity, Value and Effort. Leave blank anything you don't know.
+   - Save it with your name in the file name and email it to sean@helixops.ai.
+
+Scores: Maturity = how well it works today. Value = benefit of improving it.
+Effort = how hard the improvement is. 1 is low, 10 is high.
